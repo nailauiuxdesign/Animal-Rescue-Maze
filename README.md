@@ -1,5 +1,7 @@
 # Animal Rescue Maze
 
+[![Play the Game](https://img.shields.io/badge/PLAY%20THE%20GAME-Launch%20Game-e8871a?style=for-the-badge)](https://codeinplace.stanford.edu/cip6/share/VtgSWTUFxWJYhFjlDUwF)
+
 Guide a lost cub through a maze and safely back home. Collect food, avoid spike
 traps, and reach the goal before time runs out.
 
