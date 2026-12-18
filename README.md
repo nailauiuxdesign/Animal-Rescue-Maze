@@ -5,9 +5,21 @@
 Guide a lost cub through a maze and safely back home. Collect food, avoid spike
 traps, and reach the goal before time runs out.
 
-## Gameplay Preview
+## Screenshots
 
-![Animal Rescue Maze gameplay showing the maze, food, traps, and HUD](gameplay.png)
+### Gameplay
+
+![Animal Rescue Maze gameplay showing the maze, food, traps, and HUD](screenshots/gameplay.png)
+
+### Level 1 Complete
+
+![Animal Rescue Maze Level 1 completion screen](screenshots/gameLevelclear.png)
+
+### Time Out
+
+![Animal Rescue Maze time-out screen](screenshots/gametimeout.png)
+
+### Title Screen
 
 ![Animal Rescue Maze title screen](Splash.png)
 
@@ -47,8 +59,8 @@ available:
 python main.py
 ```
 
-Keep all image assets in the same directory as `main.py`; the game loads them
-using relative paths.
+Keep the game's image assets in the same directory as `main.py`; the game loads
+them using relative paths. The `screenshots/` folder contains README previews.
 
 ## Project Files
 
@@ -58,7 +70,9 @@ using relative paths.
 | `bg.png` | Maze background |
 | `Cubs.png` | Player character |
 | `Goal.png` | Safe-home goal |
-| `gameplay.png` | Gameplay screenshot |
+| `screenshots/gameplay.png` | Gameplay screenshot |
+| `screenshots/gameLevelclear.png` | Level 1 completion screen |
+| `screenshots/gametimeout.png` | Time-out screen |
 | `Splash.png` | Title screen |
 | `Score.png` | Win screen background |
 | `Lost.png` | Game-over screen background |
