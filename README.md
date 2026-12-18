@@ -7,18 +7,6 @@ traps, and reach the goal before time runs out.
 
 ## Screenshots
 
-### Gameplay
-
-![Animal Rescue Maze gameplay showing the maze, food, traps, and HUD](screenshots/gameplay.png)
-
-### Level 1 Complete
-
-![Animal Rescue Maze Level 1 completion screen](screenshots/gameLevelclear.png)
-
-### Time Out
-
-![Animal Rescue Maze time-out screen](screenshots/gametimeout.png)
-
 ### Title Screen
 
 ![Animal Rescue Maze title screen](Splash.png)
@@ -76,6 +64,20 @@ them using relative paths. The `screenshots/` folder contains README previews.
 | `Splash.png` | Title screen |
 | `Score.png` | Win screen background |
 | `Lost.png` | Game-over screen background |
+
+## Gameplay Screenshots
+
+### Gameplay
+
+![Animal Rescue Maze gameplay showing the maze, food, traps, and HUD](screenshots/gameplay.png)
+
+### Level 1 Complete
+
+![Animal Rescue Maze Level 1 completion screen](screenshots/gameLevelclear.png)
+
+### Time Out
+
+![Animal Rescue Maze time-out screen](screenshots/gametimeout.png)
 
 ## Development
 
