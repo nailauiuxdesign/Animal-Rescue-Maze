@@ -20,10 +20,17 @@ choices, and a shorter time limit.
 
 ### Title Screen
 
-![Animal Rescue Maze title screen](Splash.png)
+![Animal Rescue Maze title screen](screenshots/title.png)
 
 The opening screen introduces the game. Selecting **PLAY GAME** opens the
 instruction guide before the first run.
+
+### Play Screen
+
+![Animal Rescue Maze play screen with the game objective and Play Game button](screenshots/play.png)
+
+This screen introduces the rescue objective and provides the **PLAY GAME**
+button to begin.
 
 ## Features
 
@@ -72,6 +79,8 @@ them using relative paths. The `screenshots/` folder contains README previews.
 | `bg.png` | Maze background |
 | `Cubs.png` | Player character |
 | `Goal.png` | Safe-home goal |
+| `screenshots/title.png` | Title screen preview |
+| `screenshots/play.png` | Play screen preview |
 | `screenshots/gameplay.png` | Gameplay screenshot |
 | `screenshots/gameLevelclear.png` | Level 1 completion screen |
 | `screenshots/gametimeout.png` | Time-out screen |
