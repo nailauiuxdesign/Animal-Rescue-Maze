@@ -81,9 +81,9 @@ them using relative paths. The `screenshots/` folder contains README previews.
 | `Score.png` | Win screen background |
 | `Lost.png` | Game-over screen background |
 
-## Gameplay Screenshots
+## Game Play Screenshots
 
-### Gameplay
+### Game Play
 
 ![Animal Rescue Maze gameplay showing the maze, food, traps, and HUD](screenshots/gameplay.png)
 
