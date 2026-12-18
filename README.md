@@ -25,13 +25,6 @@ choices, and a shorter time limit.
 The opening screen introduces the game. Selecting **PLAY GAME** opens the
 instruction guide before the first run.
 
-### Play Screen
-
-![Animal Rescue Maze play screen with the game objective and Play Game button](screenshots/play.png)
-
-This screen introduces the rescue objective and provides the **PLAY GAME**
-button to begin.
-
 ## Features
 
 - A 15 x 15 maze with randomly placed food and spike traps on each new game.
@@ -91,6 +84,13 @@ them using relative paths. The `screenshots/` folder contains README previews.
 | `Lost.png` | Game-over screen background |
 
 ## Game Play Screenshots
+
+### Play Screen
+
+![Animal Rescue Maze play screen with the game objective and Play Game button](screenshots/play.png)
+
+This screen introduces the rescue objective and provides the **PLAY GAME**
+button to begin.
 
 ### Game Play
 
