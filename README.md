@@ -1,6 +1,6 @@
 # Animal Rescue Maze
 
-<p align="center">
+<p>
   <a href="https://codeinplace.stanford.edu/cip6/share/VtgSWTUFxWJYhFjlDUwF">
     <img src="https://img.shields.io/badge/PLAY%20THE%20GAME-Launch%20Game-e8871a?style=for-the-badge" alt="Play the Game">
   </a>
