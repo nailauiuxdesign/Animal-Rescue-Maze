@@ -8,6 +8,11 @@ COLS     = 15
 ROWS     = 15
 CANVAS_W = COLS * CELL   # 420
 CANVAS_H = ROWS * CELL + 90   # 510
+ASSET_DIR = 'assets'
+
+
+def asset_path(filename):
+    return ASSET_DIR + '/' + filename
 
 MAZE = [
     [1,1,1,1,1,1,1,1,1,1,1,1,1,1,1],
@@ -61,7 +66,7 @@ GUIDE_BG     = '#fad795e3'
 # ─────────────────────────────────────────
 
 def draw_poster(canvas, poster_tick):
-    canvas.crear_imagen(0, 0, 'Splash.png')
+    canvas.crear_imagen(0, 0, asset_path('Splash.png'))
 
     colors = [BTN_TEXT, BTN_COLOR, GOAL_COLOR, WIN_SCORE, GOAL_COLOR, BTN_COLOR]
     color  = colors[poster_tick % len(colors)]
@@ -82,7 +87,7 @@ def draw_poster(canvas, poster_tick):
 
 def draw_guide(canvas, poster_tick):
     # Draw animated splash behind the guide card
-    canvas.crear_imagen(0, 0, 'Splash.png')
+    canvas.crear_imagen(0, 0, asset_path('Splash.png'))
     colors = [BTN_TEXT, BTN_COLOR, GOAL_COLOR, WIN_SCORE, GOAL_COLOR, BTN_COLOR]
     color  = colors[poster_tick % len(colors)]
     dots   = ['', '.', '..', '...']
@@ -181,7 +186,7 @@ def draw_guide(canvas, poster_tick):
 # ─────────────────────────────────────────
 
 def draw_level2_screen(canvas, score, elapsed_time, collected, food_cells, tick):
-    canvas.crear_imagen(0, 0, 'Score.png')
+    canvas.crear_imagen(0, 0, asset_path('Score.png'))
     pw = CANVAS_W - 135
     ph = -50
     px = 120
@@ -205,7 +210,7 @@ def draw_level2_screen(canvas, score, elapsed_time, collected, food_cells, tick)
 # ─────────────────────────────────────────
 
 def draw_win_screen(canvas, score, elapsed_time, collected, food_cells, tick):
-    canvas.crear_imagen(0, 0, 'Score.png')
+    canvas.crear_imagen(0, 0, asset_path('Score.png'))
     pw = CANVAS_W - 135
     ph = -50
     px = 120
@@ -244,7 +249,7 @@ def draw_win_screen(canvas, score, elapsed_time, collected, food_cells, tick):
 # ─────────────────────────────────────────
 
 def draw_lost_screen(canvas, score, elapsed_time, collected, food_cells, tick, lost_reason):
-    canvas.crear_imagen(0, 0, 'Lost.png')
+    canvas.crear_imagen(0, 0, asset_path('Lost.png'))
     pw = CANVAS_W - 135
     ph = -50
     px = 120
@@ -394,7 +399,7 @@ def draw_dpad(canvas, hud_y, last_key):
 # ─────────────────────────────────────────
 
 def draw_maze(canvas, collected, food_cells, trap_cells):
-    canvas.crear_imagen(0, 0, 'bg.png')
+    canvas.crear_imagen(0, 0, asset_path('bg.png'))
     canvas.create_rectangle(CELL, CELL, (COLS-1)*CELL, (ROWS-1)*CELL, WALL_OVERLAY)
 
     for row in range(ROWS):
@@ -408,7 +413,7 @@ def draw_maze(canvas, collected, food_cells, trap_cells):
     gx = GOAL_COL * CELL
     gy = GOAL_ROW * CELL
     canvas.create_text(gx-28, gy+9, 'SAFE', color=HUD_CARD, font_size=10)
-    canvas.crear_imagen(gx+12, gy-55, 'Goal.png')
+    canvas.crear_imagen(gx+12, gy-55, asset_path('Goal.png'))
 
     # Spike traps
     for (tr, tc) in trap_cells:
@@ -436,7 +441,7 @@ def draw_maze(canvas, collected, food_cells, trap_cells):
 # ─────────────────────────────────────────
 
 def draw_cub(canvas, row, col):
-    canvas.crear_imagen(col * CELL, row * CELL + 3, 'Cubs.png')
+    canvas.crear_imagen(col * CELL, row * CELL + 3, asset_path('Cubs.png'))
 
 
 # ─────────────────────────────────────────
@@ -537,11 +542,11 @@ def main():
     MOVE_DELAY = 3
 
     # Show splash immediately then preload all images
-    canvas.crear_imagen(0, 0, 'Splash.png')
+    canvas.crear_imagen(0, 0, asset_path('Splash.png'))
     time.sleep(0.05)
     for _ in range(5):
         for img in ['Splash.png', 'bg.png', 'Goal.png', 'Cubs.png', 'Score.png', 'Lost.png']:
-            canvas.crear_imagen(-9999, -9999, img)
+            canvas.crear_imagen(-9999, -9999, asset_path(img))
         time.sleep(0.05)
     time.sleep(0.3)
 

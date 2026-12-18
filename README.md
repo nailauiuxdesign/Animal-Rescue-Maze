@@ -62,24 +62,27 @@ The game ends if time runs out or a spike trap reduces your score to zero.
 ## Run the Game
 
 This project uses the `graphics` module and `Canvas` API provided by the Stanford
-Code in Place environment. Run it in an environment where that module is
-available:
+Code in Place environment. From the project root, run it in an environment where
+that module is available:
 
 ```bash
 python main.py
 ```
 
-Keep the game's image assets in the same directory as `main.py`; the game loads
-them using relative paths. The `screenshots/` folder contains README previews.
+The game's runtime image assets are in `assets/`, and `main.py` loads them from
+there. The separate `screenshots/` folder contains README previews.
 
 ## Project Files
 
 | File | Description |
 | --- | --- |
 | `main.py` | Game loop, maze, controls, scoring, and screens |
-| `bg.png` | Maze background |
-| `Cubs.png` | Player character |
-| `Goal.png` | Safe-home goal |
+| `assets/bg.png` | Maze background |
+| `assets/Cubs.png` | Player character |
+| `assets/Goal.png` | Safe-home goal |
+| `assets/Splash.png` | Game splash screen |
+| `assets/Score.png` | Win screen background |
+| `assets/Lost.png` | Game-over screen background |
 | `screenshots/title.png` | Title screen preview |
 | `screenshots/play.png` | Play screen preview |
 | `screenshots/gameplay.png` | Gameplay screenshot |
@@ -87,9 +90,6 @@ them using relative paths. The `screenshots/` folder contains README previews.
 | `screenshots/gametimeout.png` | Time-out screen |
 | `screenshots/gamehitspike.png` | Spike-hit game-over screen |
 | `screenshots/gamelevel2.png` | Level 2 preview screen |
-| `Splash.png` | Title screen |
-| `Score.png` | Win screen background |
-| `Lost.png` | Game-over screen background |
 
 ## Game Play Screenshots
 
