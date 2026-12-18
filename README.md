@@ -6,19 +6,22 @@
   </a>
 </p>
 
-## About the Game
+## Introduction
 
-Animal Rescue Maze is a timed maze puzzle game about guiding a lost cub through
-a dangerous forest and back to its safe home. Find food along winding paths,
-avoid spike traps, and reach the goal before the 60-second timer expires.
+For my final project in the **Stanford Code in Place Python course**, I built
+**Animal Rescue Maze**, a timed puzzle game where you guide a lost cub through a
+forest maze and back to its safe home.
 
-Each food item is worth 10 points, reaching home earns 50 points, and collecting
-all 15 food items adds a 30-point bonus. Spike traps deduct 20 points; the run
-ends if your score reaches zero or time runs out before you get home.
+You have 60 seconds to find the exit. Collect 15 randomly placed food items
+(+10 points each), avoid five randomly placed spike traps (-20 points each), and
+reach home for +50 points. Collecting all the food earns an extra 30 points.
+Move with WASD, the arrow keys, or the on-screen control pad. The HUD tracks
+your score, steps, and remaining time; the timer turns red in its final 10
+seconds.
 
-Only Level 1 is playable right now. After completing it, the game shows a Level 2
-preview. Planned ideas for that level include a larger maze, more traps, cub
-choices, and a shorter time limit.
+Food and traps are randomized each round. Only Level 1 is playable now; after
+winning, the game shows a Level 2 preview. Planned ideas for Level 2 include a
+larger maze, more traps, a choice of cub, and a shorter time limit.
 
 ## Title
 
@@ -32,7 +35,8 @@ instruction guide before the first run.
 ## Features
 
 - A 15 x 15 maze with randomly placed food and spike traps on each new game.
-- A 60-second countdown, score and step counters, and an on-screen directional pad.
+- A 60-second countdown that turns red in its final 10 seconds, score and step
+  counters, and an on-screen directional pad.
 - A first-time instruction guide, win and game-over screens, and a replay option.
 - A Level 2 preview screen; the next level is not playable yet.
 
