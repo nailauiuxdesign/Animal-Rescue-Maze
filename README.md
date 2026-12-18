@@ -76,7 +76,10 @@ there. The separate `screenshots/` folder contains README previews.
 
 | File | Description |
 | --- | --- |
-| `main.py` | Game loop, maze, controls, scoring, and screens |
+| `main.py` | Application entry point and main game loop |
+| `game_config.py` | Maze layout, settings, colors, and asset paths |
+| `game_state.py` | Game-state initialization, random placements, and movement helpers |
+| `rendering.py` | Title, guide, gameplay, HUD, and end-screen drawing |
 | `assets/bg.png` | Maze background |
 | `assets/Cubs.png` | Player character |
 | `assets/Goal.png` | Safe-home goal |
@@ -152,8 +155,9 @@ version.
 ## Development
 
 The game is written in Python using the `Canvas` API from the Code in Place
-`graphics` library; it does not use a separate game engine. A main loop handles
-keyboard and on-screen controls, movement and collision checks, the timer and
-score, and transitions between the title, guide, gameplay, win, loss, and Level
-2 preview screens. Canvas shapes, lines, and text are combined with PNG assets
-to draw the game.
+`graphics` library; it does not use a separate game engine. The code is split by
+responsibility: `game_config.py` stores shared settings, `game_state.py`
+initializes and updates game data, and `rendering.py` draws the screens and
+controls. `main.py` coordinates input, movement, collisions, the timer, score,
+and transitions between screens. Canvas shapes and text are combined with PNG
+assets to draw the game.
