@@ -5,6 +5,10 @@
 Guide a lost cub through a maze and safely back home. Collect food, avoid spike
 traps, and reach the goal before time runs out.
 
+## Gameplay Preview
+
+![Animal Rescue Maze gameplay showing the maze, food, traps, and HUD](gameplay.png)
+
 ![Animal Rescue Maze title screen](Splash.png)
 
 ## Features
@@ -54,6 +58,7 @@ using relative paths.
 | `bg.png` | Maze background |
 | `Cubs.png` | Player character |
 | `Goal.png` | Safe-home goal |
+| `gameplay.png` | Gameplay screenshot |
 | `Splash.png` | Title screen |
 | `Score.png` | Win screen background |
 | `Lost.png` | Game-over screen background |
